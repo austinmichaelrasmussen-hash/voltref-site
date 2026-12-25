@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoltRef — Electrician Field Toolkit</title>
+  <meta name="description" content="100% offline NEC electrical calculators, conduit bending, 56-breaker panel schedules, 2D lighting layouts, and 103 illustrated hardware definitions built for electricians." />
+  <style>
+    :root { --bg:#0b0f14; --card:#141b24; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --amber:#f59e0b; --sky:#38bdf8; --emerald:#10b981; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
+    .logo { width:44px; height:44px; border-radius:12px; border:2px solid var(--amber); background:#0f172a; display:flex; align-items:center; justify-content:center; font-size:22px; }
+    .brand h1 { margin:0; font-size:20px; letter-spacing:-0.02em; }
+    .brand small { display:block; color:var(--muted); font-size:12px; }
+    nav { display:flex; gap:16px; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; }
+    nav a:hover { color:var(--amber); }
+    .hero { padding:36px 0 28px; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(245,158,11,.15); color:var(--amber); border:1px solid rgba(245,158,11,.35); font-size:12px; font-weight:700; margin-bottom:14px; }
+    .hero h2 { margin:0 0 12px; font-size:clamp(28px,5vw,42px); line-height:1.12; }
+    .hero p { color:var(--muted); font-size:16px; max-width:660px; margin:0 0 22px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:16px; color:var(--amber); }
+    .card p { margin:0; font-size:13.5px; color:var(--muted); }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    footer a { color:var(--sky); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <div class="logo">⚡</div>
+        <div>
+          <h1>VoltRef</h1>
+          <small>Electrician Field Toolkit</small>
+        </div>
+      </a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">100% Offline · Zero Ads · One-Time Purchase</span>
+      <h2>Built for the Jobsite.<br />Zero Cell Service Required.</h2>
+      <p>VoltRef is a one-handed, zero-typing electrical field reference engineered for journeymen and apprentices — combining NEC calculators, conduit bending marks, breaker schedules, 2D lighting layouts, and 103 illustrated hardware definitions in one fast offline app.</p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Conduit Fill &amp; Bending</h3>
+        <p>NEC Ch. 9 mixed-gauge conduit fill plus 1/8&Prime; offset, rolling offset, 3-pt/4-pt saddle, 90&deg; stub, and 10-ft multi-bend stick planner with bender shoe direction graphics.</p>
+      </div>
+      <div class="card">
+        <h3>NEC Calculators</h3>
+        <p>Voltage drop (1&Oslash;/3&Oslash;), mixed-gauge Box Fill (314.16), Pull Boxes (314.28), Residential Load Calc (220.82 Optional &amp; Part III Standard), 2D Lighting Layout, Ohm&apos;s Law, and Motor/Transformer sizing.</p>
+      </div>
+      <div class="card">
+        <h3>NEC Tables &amp; Schedules</h3>
+        <p>310.16 ampacity with ambient/bundling derating, 250.66/250.122 grounding, 110.26 clearances, 300.5 burial depths, strapping rules, 240.6 breakers/fuses, and 56-breaker color-coded panel schedules.</p>
+      </div>
+      <div class="card">
+        <h3>103 Illustrated Definitions</h3>
+        <p>Visual hardware &amp; trade slang guide with custom offline blueprint diagrams, supply-house catalog names, and practical jobsite tips — plus a 25-ft tape fraction calculator, torque specs, and built-in work light.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 VoltRef. Field reference based on NEC 2020/2023; always verify against local AHJ and equipment labels.</span>
+      <span><a href="./support.html">Support</a> &middot; <a href="./privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>

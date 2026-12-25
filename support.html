@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — VoltRef</title>
+  <style>
+    :root { --bg:#0b0f14; --card:#141b24; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --amber:#f59e0b; --sky:#38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:780px; margin:0 auto; padding:28px 20px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:28px; }
+    a { color:var(--sky); text-decoration:none; }
+    nav { display:flex; gap:16px; }
+    nav a { color:var(--muted); font-size:14px; font-weight:600; }
+    nav a:hover { color:var(--amber); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; margin-bottom:16px; }
+    h1 { margin:0 0 8px; font-size:28px; color:var(--amber); }
+    h2 { margin:0 0 10px; font-size:18px; color:var(--text); }
+    p, li { color:#cbd5e1; font-size:14.5px; }
+    .btn { display:inline-block; margin-top:8px; padding:10px 16px; border-radius:10px; background:var(--amber); color:#0b0f14; font-weight:800; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="./" style="color:var(--text);font-weight:800;font-size:18px;">⚡ VoltRef</a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="./support.html" style="color:var(--amber);">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h1>VoltRef Support</h1>
+      <p>Need help with a calculator, spotted a local code variation, or want to request a new field tool or hardware diagram?</p>
+      <p>Open a support ticket directly on our public support board and we&apos;ll get right back to you:</p>
+      <a class="btn" href="https://github.com/austinmichaelrasmussen-hash/voltref-site/issues/new" target="_blank" rel="noopener">Submit Support Request / Feature Idea</a>
+    </div>
+
+    <div class="card">
+      <h2>Quick FAQ</h2>
+      <ul>
+        <li><strong>Does VoltRef work underground or in mechanical rooms with no signal?</strong> Yes — 100% of calculators, NEC reference tables, panel schedules, and 103 hardware diagrams are stored locally inside the app.</li>
+        <li><strong>How do I switch between Dark Mode and Sunlight Mode?</strong> Tap the <strong>Auto / Sun / Dark</strong> button in the top bar. In Auto mode, VoltRef automatically switches to high-contrast Sunlight Mode in bright outdoor conditions.</li>
+        <li><strong>Why does the Work Light ask for Camera permission?</strong> On iOS and Android, the rear LED flashlight is controlled through the camera flash hardware. VoltRef never takes photos or records video.</li>
+        <li><strong>Disclaimer:</strong> VoltRef is a quick field reference based on NEC 2020/2023. Always verify final installations against your local Authority Having Jurisdiction (AHJ) amendments and equipment nameplate labels.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
